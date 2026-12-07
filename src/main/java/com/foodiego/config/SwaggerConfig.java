@@ -25,8 +25,8 @@ public class SwaggerConfig {
     }
     private ApiInfo apiInfo() {
         return new ApiInfoBuilder()
-                .title("FoodieGo API Documentation")
-                .description("FoodieGo - Local Food Review & Flash Deal Platform")
+                .title("寻味 XunWei API Documentation")
+                .description("XunWei - Local Food Review & Flash Deal Platform")
                 .version("1.0.0")
                 .build();
     }

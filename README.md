@@ -1,8 +1,8 @@
-# FoodieGo
+# 寻味 XunWei
 
 ## Project Overview
 
-FoodieGo is a local food review and flash-deal platform backend built on Spring Boot. It provides
+XunWei is a local food review and flash-deal platform backend built on Spring Boot. It provides
 shop discovery, voucher flash sales (seckill), user social features, and more.
 
 ## Tech Stack

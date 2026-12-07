@@ -12,8 +12,8 @@
     <groupId>com.foodiego</groupId>
     <artifactId>foodiego</artifactId>
     <version>0.0.1-SNAPSHOT</version>
-    <name>foodiego</name>
-    <description>FoodieGo - Local Food Review &amp; Flash Deal Platform</description>
+    <name>寻味 XunWei</name>
+    <description>XunWei - Local Food Review &amp; Flash Deal Platform</description>
 
     <properties>
         <java.version>1.8</java.version>
